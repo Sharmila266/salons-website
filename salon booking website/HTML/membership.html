@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Membership - Luxe Salon</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Boxicons -->
+<link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+<link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body class="main-bg">
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar navbar-expand-lg navbar-dark custom-nav sticky-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">
+      <i class='bx bxs-spa'></i> Luxe Salon
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link active" href="membership.html">Membership</a></li>
+         <li class="nav-item"><a class="nav-link " href="login.html">Login</a></li>
+          <li class="nav-item"><a class="nav-link" href="signup.html">Signup</a></li>
+
+        <!-- Cart Icon -->
+        <li class="nav-item ms-3">
+          <a class="btn btn-pink position-relative" href="cart.html">
+            <i class='bx bx-cart'></i>
+            <span id="cartCount" class="badge bg-light text-dark cart-badge">0</span>
+          </a>
+        </li>
+         <li class="nav-item"><a class="nav-link" href="profile.html"> <img src="IMAGES/pro.png"
+                 class="profile-avatar"
+                 alt="Profile"></a></li>
+      </ul>
+    </div>
+   
+  </div>
+</nav>
+
+<!-- ===== MEMBERSHIP HERO SECTION ===== -->
+<section class="membership-hero">
+    <div class="hero-overlay">
+        <div class="container text-center hero-content">
+            <h1 class="hero-title">
+                Become a Salon Member & Save More
+            </h1>
+
+            <p class="hero-subtitle">
+                Unlock exclusive benefits, significant discounts on all services,
+                and priority booking. Elevate your salon experience with our
+                membership plans.
+            </p>
+
+            <a href="join.html" class="btn btn-membership">
+                Join Membership
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- ================= MEMBERSHIP PLANS ================= -->
+<section class="py-5">
+<div class="container">
+
+<h4 class="section-title mb-4">Membership Plans</h4>
+
+<div class="row g-4">
+
+  <!-- Silver -->
+  <div class="col-md-6 col-lg-4">
+    <div class="plan-card silver">
+      <h6>Silver Membership</h6>
+      <h3>₹2849 <small>/ month</small></h3>
+      <ul>
+        <li>10% off services</li>
+        <li>Birthday discount</li>
+        <li>Priority booking</li>
+      </ul>
+      <button class="btn btn-outline-light w-100">Select Plan</button>
+    </div>
+  </div>
+
+  <!-- Gold -->
+  <div class="col-md-6 col-lg-4">
+    <div class="plan-card gold popular">
+      <span class="badge bg-danger popular-badge">Popular</span>
+      <h6>Gold Membership</h6>
+      <h3>₹3129 <small>/ quarter</small></h3>
+      <ul>
+        <li>15% off services</li>
+        <li>Free facial yearly</li>
+        <li>Priority booking</li>
+      </ul>
+      <button class="btn btn-pink w-100">Select Plan</button>
+    </div>
+  </div>
+
+  <!-- Platinum -->
+  <div class="col-md-6 col-lg-4">
+    <div class="plan-card platinum">
+      <h6>Platinum Membership</h6>
+      <h3>₹5399 <small>/ year</small></h3>
+      <ul>
+        <li>20% off services</li>
+        <li>Free spa session yearly</li>
+        <li>VIP priority booking</li>
+      </ul>
+      <button class="btn btn-outline-light w-100">Select Plan</button>
+    </div>
+  </div>
+
+</div>
+</div>
+</section>
+
+<!-- ================= PLAN COMPARISON ================= -->
+<section class="pb-5">
+<div class="container">
+
+<h4 class="section-title mb-4">Plan Comparison</h4>
+
+<div class="table-responsive">
+<table class="table table-dark table-bordered text-center">
+  <thead>
+    <tr>
+      <th>Benefit</th>
+      <th>Silver</th>
+      <th>Gold</th>
+      <th>Platinum</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Discount on Services</td>
+      <td>10%</td>
+      <td>15%</td>
+      <td>20%</td>
+    </tr>
+    <tr>
+      <td>Free Spa</td>
+      <td>—</td>
+      <td>1 per year</td>
+      <td>2 per year</td>
+    </tr>
+    <tr>
+      <td>Priority Booking</td>
+      <td>✔</td>
+      <td>✔</td>
+      <td>✔</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+
+</div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="pb-5">
+<div class="container">
+
+<h4 class="section-title mb-4">Frequently Asked Questions</h4>
+
+<div class="accordion" id="faqAccordion">
+
+  <div class="accordion-item bg-transparent border-light">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed bg-transparent text-white"
+              data-bs-toggle="collapse" data-bs-target="#faq1">
+        How long is membership valid?
+      </button>
+    </h2>
+    <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+      <div class="accordion-body text-white">
+        Membership validity depends on the selected plan duration.
+      </div>
+    </div>
+  </div>
+
+  <div class="accordion-item bg-transparent border-light">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed bg-transparent text-white"
+              data-bs-toggle="collapse" data-bs-target="#faq2">
+        Can I cancel anytime?
+      </button>
+    </h2>
+    <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+      <div class="accordion-body text-white">
+        Yes, cancellation is allowed as per salon policy.
+      </div>
+    </div>
+  </div>
+
+</div>
+
+</div>
+</section>
+
+<!-- ================= CTA ================= -->
+<section class="cta-section text-center py-5">
+  <h4>Start Saving Today</h4>
+ <a href="membership.html" class="btn btn-outline-light">
+    Get Membership
+</a>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer text-center py-4">
+  <p>Copyright © Luxe Salon 2024. All rights reserved.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | Luxe Salon</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar navbar-expand-lg navbar-dark custom-nav sticky-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">
+      <i class='bx bxs-spa'></i> Luxe Salon
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="services.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="membership.html">Membership</a></li>
+         <li class="nav-item"><a class="nav-link " href="login.html">Login</a></li>
+          <li class="nav-item"><a class="nav-link" href="signup.html">Signup</a></li>
+
+        <!-- Cart Icon -->
+        <li class="nav-item ms-3">
+          <a class="btn btn-pink position-relative" href="cart.html">
+            <i class='bx bx-cart'></i>
+            <span id="cartCount" class="badge bg-light text-dark cart-badge">0</span>
+          </a>
+        </li>
+         <li class="nav-item"><a class="nav-link" href="profile.html"> <img src="IMAGES/pro.png"
+                 class="profile-avatar"
+                 alt="Profile"></a></li>
+      </ul>
+    </div>
+   
+  </div>
+</nav>
+
+<!-- ===== SERVICES HEADER ===== -->
+<section class="text-center py-4">
+    <h2 class="section-title">Our Premium Services</h2>
+    <p>Choose from our luxury salon services</p>
+</section>
+
+<!-- ===== FILTER BUTTONS ===== -->
+<div class="container">
+    <div class="filter-buttons">
+        <button class="btn btn-filter active" onclick="filterServices('all', event)">All</button>
+        <button class="btn btn-filter" onclick="filterServices('hair', event)">Hair</button>
+        <button class="btn btn-filter" onclick="filterServices('makeup', event)">Makeup</button>
+        <button class="btn btn-filter" onclick="filterServices('spa', event)">Spa</button>
+    </div>
+</div>
+
+<!-- ===== SERVICES GRID ===== -->
+<div class="container pb-5">
+    <div class="row g-4">
+
+        <!-- Hair -->
+        <div class="col-md-6 col-lg-4 service-item hair">
+            <div class="service-card">
+                <img src="IMAGES/haircut (1).png" alt="Hair Styling">
+                <h5>Hair Styling</h5>
+                <p>Professional for all hair types and events.</p>
+                <button class="btn btn-book mt-2">Book Now</button>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 service-item hair">
+            <div class="service-card">
+                <img src="IMAGES/haircut (2).png" alt="Hair Cut">
+                <h5>Feather Cut</h5>
+                <p>Trendy and classic cuts by expert stylists.</p>
+                <button class="btn btn-book mt-2">Book Now</button>
+            </div>
+        </div>
+         <div class="col-md-6 col-lg-4 service-item hair">
+            <div class="service-card">
+                <img src="IMAGES/haircut (3).png" alt="Hair Cut">
+                <h5>Bob Cut</h5>
+                <p>Trendy and classic cuts by expert stylists.</p>
+                <button class="btn btn-book mt-2">Book Now</button>
+            </div>
+        </div>
+         <div class="col-md-6 col-lg-4 service-item hair">
+            <div class="service-card">
+                <img src="IMAGES/haircut (4).png" alt="Hair Cut">
+                <h5>Layered Cut</h5>
+                <p>Trendy and classic cuts by expert stylists.</p>
+                <button class="btn btn-book mt-2">Book Now</button>
+            </div>
+        </div>
+         <div class="col-md-6 col-lg-4 service-item hair">
+            <div class="service-card">
+                <img src="IMAGES/haircut (5).png" alt="Hair Cut">
+                <h5>Short hair Cut</h5>
+                <p>Trendy and classic cuts by expert stylists.</p>
+                <button class="btn btn-book mt-2">Book Now</button>
+            </div>
+        </div>
+         <div class="col-md-6 col-lg-4 service-item hair">
+            <div class="service-card">
+                <img src="IMAGES/haircut (6).png" alt="Hair Cut">
+                <h5>Celebrity Cut</h5>
+                <p>Trendy and classic cuts by expert stylists.</p>
+                <button class="btn btn-book mt-2">Book Now</button>
+            </div>
+        </div>
+         <div class="col-md-6 col-lg-4 service-item hair">
+            <div class="service-card">
+                <img src="IMAGES/haircut (7).png" alt="Hair Cut">
+                <h5>Half feather Cut</h5>
+                <p>Trendy and classic cuts by expert stylists.</p>
+                <button class="btn btn-book mt-2">Book Now</button>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-4 service-item hair">
+            <div class="service-card">
+                <img src="IMAGES/haircut (8).png" alt="Hair Cut">
+                <h5>Choppy fringe Cut</h5>
+                <p>Trendy and classic cuts by expert stylists.</p>
+                <button class="btn btn-book mt-2">Book Now</button>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-4 service-item hair">
+            <div class="service-card">
+                <img src="IMAGES/haircut (9).png" alt="Hair Cut">
+                <h5>Temple fade Cut</h5>
+                <p>Trendy and classic cuts by expert stylists.</p>
+                <button class="btn btn-book mt-2">Book Now</button>
+            </div>
+        </div>
+        
+
+        <!-- Makeup -->
+        <div class="col-md-6 col-lg-4 service-item makeup">
+            <div class="service-card">
+                <img src="IMAGES/bridal.png" alt="Bridal Makeup">
+                <h5>Bridal Makeup</h5>
+                <p>Elegant bridal and party makeup services.</p>
+                <button class="btn btn-book mt-2">Book Now</button>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 service-item makeup">
+            <div class="service-card">
+                <img src="IMAGES/party.png" alt="Party Makeup">
+                <h5>Party Makeup</h5>
+                <p>Glam looks for parties and special occasions.</p>
+                <button class="btn btn-book mt-2">Book Now</button>
+            </div>
+        </div>
+ <div class="col-md-6 col-lg-4 service-item makeup">
+            <div class="service-card">
+                <img src="IMAGES/aesteatic.png" alt="Party Makeup">
+                <h5>Aesthetic Makeup</h5>
+                <p>Glam looks for parties and special occasions.</p>
+                <button class="btn btn-book mt-2">Book Now</button>
+            </div>
+        </div>
+ <div class="col-md-6 col-lg-4 service-item makeup">
+            <div class="service-card">
+                <img src="IMAGES/southindian.png" alt="Party Makeup">
+                <h5>South Indian Makeup</h5>
+                <p>Glam looks for parties and special occasions.</p>
+                <button class="btn btn-book mt-2">Book Now</button>
+            </div>
+        </div>
+ <div class="col-md-6 col-lg-4 service-item makeup">
+            <div class="service-card">
+                <img src="IMAGES/northin.png" alt="Party Makeup">
+                <h5>North Indian Makeup</h5>
+                <p>Glam looks for parties and special occasions.</p>
+                <button class="btn btn-book mt-2">Book Now</button>
+            </div>
+        </div>
+ <div class="col-md-6 col-lg-4 service-item makeup">
+            <div class="service-card">
+                <img src="IMAGES/traditional.png" alt="Party Makeup">
+                <h5>Traditional Makeup</h5>
+                <p>Glam looks for parties and special occasions.</p>
+                <button class="btn btn-book mt-2">Book Now</button>
+            </div>
+        </div>
+ <div class="col-md-6 col-lg-4 service-item makeup">
+            <div class="service-card">
+                <img src="IMAGES/modrn.png" alt="Party Makeup">
+                <h5>Modern Makeup</h5>
+                <p>Glam looks for parties and special occasions.</p>
+                <button class="btn btn-book mt-2">Book Now</button>
+            </div>
+        </div>
+ <div class="col-md-6 col-lg-4 service-item makeup">
+            <div class="service-card">
+                <img src="IMAGES/trendy.png" alt="Party Makeup">
+                <h5>Trends Makeup</h5>
+                <p>Glam looks for parties and special occasions.</p>
+                <button class="btn btn-book mt-2">Book Now</button>
+            </div>
+        </div>
+ <div class="col-md-6 col-lg-4 service-item makeup">
+            <div class="service-card">
+                <img src="IMAGES/kids.png" alt="Party Makeup">
+                <h5>Kids Makeup</h5>
+                <p>Glam looks for parties and special occasions.</p>
+                <button class="btn btn-book mt-2">Book Now</button>
+            </div>
+        </div>
+
+        <!-- Spa -->
+        <div class="col-md-6 col-lg-4 service-item spa">
+            <div class="service-card">
+                <img src="IMAGES/spa (2).png" alt="Spa Therapy">
+                <h5>Spa Therapy</h5>
+                <p>Relaxing spa treatments for stress relief.</p>
+                <button class="btn btn-book mt-2">Book Now</button>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 service-item spa">
+            <div class="service-card">
+                <img src="IMAGES/spa (4).png" alt="Facial Treatment">
+                <h5>Facial Treatment</h5>
+                <p>Deep cleansing and glowing skin treatments.</p>
+                <button class="btn btn-book mt-2">Book Now</button>
+            </div>
+        </div>
+         <div class="col-md-6 col-lg-4 service-item spa">
+            <div class="service-card">
+                <img src="IMAGES/spa (3).png" alt="Facial Treatment">
+                <h5>Body Treatment</h5>
+                <p>Deep cleansing and glowing skin treatments.</p>
+                <button class="btn btn-book mt-2">Book Now</button>
+            </div>
+        </div> <div class="col-md-6 col-lg-4 service-item spa">
+            <div class="service-card">
+                <img src="IMAGES/spas (1).png" alt="Facial Treatment">
+                <h5>Day Spa</h5>
+                <p>Deep cleansing and glowing skin treatments.</p>
+                <button class="btn btn-book mt-2">Book Now</button>
+            </div>
+        </div> <div class="col-md-6 col-lg-4 service-item spa">
+            <div class="service-card">
+                <img src="IMAGES/spas (2).png" alt="Facial Treatment">
+                <h5>Medical Treatment</h5>
+                <p>Deep cleansing and glowing skin treatments.</p>
+                <button class="btn btn-book mt-2">Book Now</button>
+            </div>
+        </div> <div class="col-md-6 col-lg-4 service-item spa">
+            <div class="service-card">
+                <img src="IMAGES/spas (3).png" alt="Facial Treatment">
+                <h5>Resort Spa Treatment</h5>
+                <p>Deep cleansing and glowing skin treatments.</p>
+                <button class="btn btn-book mt-2">Book Now</button>
+            </div>
+        </div> <div class="col-md-6 col-lg-4 service-item spa">
+            <div class="service-card">
+                <img src="IMAGES/spas (4).png" alt="Facial Treatment">
+                <h5>Ayurvedic Treatment</h5>
+                <p>Deep cleansing and glowing skin treatments.</p>
+                <button class="btn btn-book mt-2">Book Now</button>
+            </div>
+        </div> <div class="col-md-6 col-lg-4 service-item spa">
+            <div class="service-card">
+                <img src="IMAGES/spas (5).png" alt="Facial Treatment">
+                <h5>Hot Stone Spa Treatment</h5>
+                <p>Deep cleansing and glowing skin treatments.</p>
+                <button class="btn btn-book mt-2">Book Now</button>
+            </div>
+        </div> <div class="col-md-6 col-lg-4 service-item spa">
+            <div class="service-card">
+                <img src="IMAGES/spa (1).png" alt="Facial Treatment">
+                <h5>Turkish Spa Treatment</h5>
+                <p>Deep cleansing and glowing skin treatments.</p>
+                <button class="btn btn-book mt-2">Book Now</button>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+    <p>© 2026 Luxe Salon. All rights reserved.</p>
+</footer>
+
+<!-- ===== FILTER SCRIPT (NO ERROR) ===== -->
+<script src="JAVASCRIPT/script.js"></script>
+
+</body>
+</html>
